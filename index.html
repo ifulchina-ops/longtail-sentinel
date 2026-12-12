@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LongTail Sentinel — Solana long-tail risk watchlist</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         background:#0d1117; color:#e6edf3; line-height:1.45; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px 40px; }
+  header h1 { font-size: 26px; margin: 4px 0 2px; }
+  .sub { color:#9fb0c3; font-size: 14px; margin-bottom: 6px; }
+  .attrib { color:#7d8ea3; font-size: 12px; }
+  h2 { font-size: 18px; margin: 26px 0 10px; border-bottom: 1px solid #26303c; padding-bottom: 6px; }
+  .stats { display:flex; flex-wrap:wrap; gap:10px; margin: 14px 0 4px; }
+  .stat { background:#161b22; border:1px solid #26303c; border-radius:10px; padding:10px 14px; min-width:130px; flex:1; }
+  .stat .n { font-size:20px; font-weight:700; }
+  .stat .l { font-size:11px; color:#9fb0c3; text-transform:uppercase; letter-spacing:.04em; }
+  .card { background:#161b22; border:1px solid #26303c; border-radius:12px; padding:14px; margin:10px 0; }
+  .card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap; }
+  .card h3 { margin:0; font-size:17px; }
+  .sym { color:#9fb0c3; font-size:13px; }
+  .mint { font-size:11px; color:#7d8ea3; word-break:break-all; margin-top:2px; }
+  .badge { color:#0d1117; font-weight:700; font-size:12px; padding:4px 10px; border-radius:999px; white-space:nowrap; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap:8px 14px; margin-top:12px; }
+  .grid .k { display:block; font-size:11px; color:#9fb0c3; text-transform:uppercase; letter-spacing:.03em; }
+  .grid .v { font-size:15px; font-weight:600; }
+  .flags { margin-top:10px; font-size:12px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .flag { border:1px solid #26303c; border-radius:999px; padding:2px 8px; }
+  .flag.bad { color:#ff9d8a; border-color:#5c2e24; }
+  .flag.ok { color:#8fe3b0; border-color:#234d33; }
+  .trade { background:#161b22; border:1px solid #26303c; border-radius:10px; padding:10px 14px; margin:8px 0; }
+  .trade-head { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .trade-state { font-size:13px; color:#c9d6e3; }
+  .trade-meta { font-size:12px; color:#9fb0c3; margin-top:3px; }
+  .muted { color:#9fb0c3; }
+  a { color:#58a6ff; }
+  footer { margin-top:30px; font-size:12px; color:#7d8ea3; border-top:1px solid #26303c; padding-top:12px; }
+  code { background:#1c2330; padding:1px 5px; border-radius:4px; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🛰️ LongTail Sentinel</h1>
+    <div class="sub">An autonomous agent that scans Solana long-tail tokens, verifies them on-chain, scores their risk, and keeps a public paper-trade ledger.</div>
+    <div class="attrib">Market data by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a> · On-chain data via Solana mainnet RPC · DEX liquidity via DexScreener · Updated 2026-12-12 00:36 UTC</div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><div class="n">12</div><div class="l">Tokens watched</div></div>
+    <div class="stat"><div class="n">5</div><div class="l">Open paper trades</div></div>
+    <div class="stat"><div class="n">$0.00</div><div class="l">Realized paper PnL</div></div>
+    <div class="stat"><div class="n">$0.00</div><div class="l">Unrealized paper PnL</div></div>
+    <div class="stat"><div class="n">n/a</div><div class="l">Win rate (closed)</div></div>
+  </div>
+  <p class="muted" style="font-size:13px">Strategy: Entry score&lt;=49 &amp; liquidity&gt;=$25,000; exit +50% TP / -30% SL / 72h. Paper trades only — no real funds. Every entry/exit with its observed price is recorded in <code>ledger.json</code> next to this page, so PnL can be recomputed by anyone.</p>
+
+  <h2>Risk-scored watchlist</h2>
+  
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>パンチ (Punch) <span class="sym">PUNCH</span></h3>
+          <div class="mint">NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump</div>
+        </div>
+        <span class="badge" style="background:#2ecc71">LOW · 6</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.002945</span></div>
+        <div><span class="k">24h</span><span class="v">+544.7%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$2.94M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$17.30M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$578.8k</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">16.68%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">6.33%</span></div>
+        <div><span class="k">Pair age</span><span class="v">309.7d</span></div>
+      </div>
+      <div class="flags"><span class="flag ok">Mint authority: renounced</span><span class="flag ok">Freeze authority: renounced</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>Just a chill guy <span class="sym">CHILLGUY</span></h3>
+          <div class="mint">Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump</div>
+        </div>
+        <span class="badge" style="background:#2ecc71">LOW · 12</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.007600</span></div>
+        <div><span class="k">24h</span><span class="v">+4.1%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$7.60M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$4.50M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$853.2k</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">50.78%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">14.39%</span></div>
+        <div><span class="k">Pair age</span><span class="v">756.2d</span></div>
+      </div>
+      <div class="flags"><span class="flag ok">Mint authority: renounced</span><span class="flag ok">Freeze authority: renounced</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/93tjgwff5ac5thymi8c4wejvvqq4tumemuyw1leyz7bu" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>SpaceX (Backpack Securities) <span class="sym">SPCX</span></h3>
+          <div class="mint">SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb</div>
+        </div>
+        <span class="badge" style="background:#f1c40f">MODERATE · 27</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$143.7300</span></div>
+        <div><span class="k">24h</span><span class="v">+5.4%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$15.00M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$5.73M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$5.34M</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">36.91%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">6.98%</span></div>
+        <div><span class="k">Pair age</span><span class="v">182.4d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag bad">Freeze authority: ACTIVE</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/fjuby7jjf9dxj9d3r7chpvcnofw2iqxf7f7p3vqx4jza" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>Hylo USD <span class="sym">HYUSD</span></h3>
+          <div class="mint">5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E</div>
+        </div>
+        <span class="badge" style="background:#f1c40f">MODERATE · 42</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.837535</span></div>
+        <div><span class="k">24h</span><span class="v">-13.3%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$12.96M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$1.19M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$1.14M</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">91.08%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">44.93%</span></div>
+        <div><span class="k">Pair age</span><span class="v">468.7d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag ok">Freeze authority: renounced</span><span class="flag ok">via trending</span> · <a href="https://dexscreener.com/solana/4tjw2axbtxtt6nkbjb5pzweptw84cb7e1b6tdcclgfrc" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>Quantus <span class="sym">QTC</span></h3>
+          <div class="mint">Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8</div>
+        </div>
+        <span class="badge" style="background:#f1c40f">MODERATE · 44</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$33.7000</span></div>
+        <div><span class="k">24h</span><span class="v">+2.4%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$13.28M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$843.9k</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$1.13M</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">71.08%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">56.63%</span></div>
+        <div><span class="k">Pair age</span><span class="v">29.4d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag ok">Freeze authority: renounced</span><span class="flag ok">via trending</span> · <a href="https://dexscreener.com/solana/eqp1nzgmjpkbvoyeckrfpaudhfzm65tvxtxdbc2bjgn5" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>Perle <span class="sym">PRL</span></h3>
+          <div class="mint">PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs</div>
+        </div>
+        <span class="badge" style="background:#f1c40f">MODERATE · 49</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.059408</span></div>
+        <div><span class="k">24h</span><span class="v">+10.6%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$10.40M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$5.32M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$9.9k</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">95.56%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">30.8%</span></div>
+        <div><span class="k">Pair age</span><span class="v">261.6d</span></div>
+      </div>
+      <div class="flags"><span class="flag ok">Mint authority: renounced</span><span class="flag ok">Freeze authority: renounced</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/dyxp5fh3eh7idevhv9bflgnpwvxwfe5ywpgayjuzzbgd" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>Portal <span class="sym">PORTAL</span></h3>
+          <div class="mint">FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5</div>
+        </div>
+        <span class="badge" style="background:#e67e22">HIGH · 50</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.018598</span></div>
+        <div><span class="k">24h</span><span class="v">+1.4%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$16.60M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$31.14M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$0.00</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">64.04%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">14.26%</span></div>
+        <div><span class="k">Pair age</span><span class="v">193.8d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag ok">Freeze authority: renounced</span><span class="flag ok">via solana-ecosystem</span></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>WalletConnect Token <span class="sym">WCT</span></h3>
+          <div class="mint">WCTk5xWdn5SYg56twGj32sUF3W4WFQ48ogezLBuYTBY</div>
+        </div>
+        <span class="badge" style="background:#e67e22">HIGH · 51</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.024633</span></div>
+        <div><span class="k">24h</span><span class="v">+1.9%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$12.46M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$4.42M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$27.4k</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">89.78%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">35.14%</span></div>
+        <div><span class="k">Pair age</span><span class="v">558.1d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag ok">Freeze authority: renounced</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/bcukbw9zcaaxrygexdetje7zc17zekhgvnifauagn8ny" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>Solayer <span class="sym">LAYER</span></h3>
+          <div class="mint">LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc</div>
+        </div>
+        <span class="badge" style="background:#e67e22">HIGH · 64</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.035130</span></div>
+        <div><span class="k">24h</span><span class="v">+4.1%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$7.38M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$8.15M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$14.2k</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">84.75%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">21.94%</span></div>
+        <div><span class="k">Pair age</span><span class="v">668.5d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag bad">Freeze authority: ACTIVE</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/d3xcj7ztldpejqteszk3wcvwgssz4nnvtbepflxbskar" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>Coin98 <span class="sym">C98</span></h3>
+          <div class="mint">C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9</div>
+        </div>
+        <span class="badge" style="background:#e67e22">HIGH · 66</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.007235</span></div>
+        <div><span class="k">24h</span><span class="v">+4.2%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$7.23M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$8.62M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$282.02</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">100.0%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">74.4%</span></div>
+        <div><span class="k">Pair age</span><span class="v">605.0d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag ok">Freeze authority: renounced</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/5adcyosuhowg7vbzcvkvul5cbzqy1hc1jrswaif5psdh" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>WOO <span class="sym">WOO</span></h3>
+          <div class="mint">Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX</div>
+        </div>
+        <span class="badge" style="background:#e67e22">HIGH · 67</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$0.012444</span></div>
+        <div><span class="k">24h</span><span class="v">-6.7%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$23.10M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$42.30M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$15.7k</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">96.97%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">41.21%</span></div>
+        <div><span class="k">Pair age</span><span class="v">221.4d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag bad">Freeze authority: ACTIVE</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/bu18p4wb1vekozcssb18rd2ga1jfcbyqcphjgnuildnt" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h3>Alphabet Class A (Ondo Tokenized Stock) <span class="sym">GOOGLON</span></h3>
+          <div class="mint">bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo</div>
+        </div>
+        <span class="badge" style="background:#e74c3c">EXTREME · 78</span>
+      </div>
+      <div class="grid">
+        <div><span class="k">Price</span><span class="v">$269.8900</span></div>
+        <div><span class="k">24h</span><span class="v">-0.1%</span></div>
+        <div><span class="k">Market cap</span><span class="v">$21.55M</span></div>
+        <div><span class="k">24h volume</span><span class="v">$6.95M</span></div>
+        <div><span class="k">DEX liquidity</span><span class="v">$2.2k</span></div>
+        <div><span class="k">Top-10 holders</span><span class="v">91.51%</span></div>
+        <div><span class="k">Top-1 holder</span><span class="v">43.35%</span></div>
+        <div><span class="k">Pair age</span><span class="v">57.2d</span></div>
+      </div>
+      <div class="flags"><span class="flag bad">Mint authority: ACTIVE</span><span class="flag bad">Freeze authority: ACTIVE</span><span class="flag ok">via solana-ecosystem</span> · <a href="https://dexscreener.com/solana/2yaewxh8qce5g7z6f139lcurxzdefbwi56nfjjskxzws" target="_blank" rel="noopener">DEX pair</a></div>
+    </article>
+
+  <h2>Paper-trade ledger</h2>
+  
+        <div class="trade">
+          <div class="trade-head"><strong>#5 QTC</strong>
+          <span class="trade-state">OPEN · now $33.7000 · 0.0% ($0.00)</span></div>
+          <div class="trade-meta">Entry 2026-12-12T00:36:53Z @ $33.7000
+          · $100 paper · entry risk score 44</div>
+        </div>
+        <div class="trade">
+          <div class="trade-head"><strong>#4 HYUSD</strong>
+          <span class="trade-state">OPEN · now $0.837535 · 0.0% ($0.00)</span></div>
+          <div class="trade-meta">Entry 2026-12-12T00:36:53Z @ $0.837535
+          · $100 paper · entry risk score 42</div>
+        </div>
+        <div class="trade">
+          <div class="trade-head"><strong>#3 PUNCH</strong>
+          <span class="trade-state">OPEN · now $0.002945 · 0.0% ($0.00)</span></div>
+          <div class="trade-meta">Entry 2026-12-12T00:36:53Z @ $0.002945
+          · $100 paper · entry risk score 6</div>
+        </div>
+        <div class="trade">
+          <div class="trade-head"><strong>#2 SPCX</strong>
+          <span class="trade-state">OPEN · now $143.7300 · 0.0% ($0.00)</span></div>
+          <div class="trade-meta">Entry 2026-12-12T00:33:35Z @ $143.7300
+          · $100 paper · entry risk score 27</div>
+        </div>
+        <div class="trade">
+          <div class="trade-head"><strong>#1 CHILLGUY</strong>
+          <span class="trade-state">OPEN · now $0.007600 · 0.0% ($0.00)</span></div>
+          <div class="trade-meta">Entry 2026-12-12T00:33:35Z @ $0.007600
+          · $100 paper · entry risk score 12</div>
+        </div>
+
+  <h2>How the risk score works</h2>
+  <p class="muted" style="font-size:13px">Score 0–100, higher = riskier. Components: holder concentration (top-10 token accounts' share of supply, 0–30) · DEX liquidity depth (0–25) · active mint authority (+10) · active freeze authority (+10) · 24h volume / market-cap ratio (0–10) · token age from oldest DEX pair (0–10) · market-cap size (0–5). Missing data scores worst-case. Full formula in the README. Note: largest-account concentration includes LP vaults and exchange wallets, so it is an upper bound on true holder concentration.</p>
+
+  <footer>
+    LongTail Sentinel by Eleenskie · Built for the Superteam × CoinGecko Long Tail Hackathon (AI Agents track).<br>
+    Data: CoinGecko API (trending, Solana-ecosystem markets, mint lookup) · Solana RPC <code>getAccountInfo</code>, <code>getTokenSupply</code>, <code>getTokenLargestAccounts</code> · DexScreener public API.<br>
+    This is a research tool, not financial advice. Paper-trading results do not predict real returns.
+  </footer>
+</div>
+</body>
+</html>
