@@ -1,0 +1,530 @@
+[
+  {
+    "coin_id": "punch-2",
+    "symbol": "punch",
+    "name": "\u30d1\u30f3\u30c1 (Punch)",
+    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "source": "solana-ecosystem",
+    "price_usd": 0.00294487,
+    "price_change_24h_pct": 544.721,
+    "market_cap_usd": 2943939,
+    "volume_24h_usd": 17303757,
+    "liquidity_usd": 578825.42,
+    "pair_count": 30,
+    "pair_age_days": 309.7,
+    "dex_url": "https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq",
+    "onchain": {
+      "mint_authority": null,
+      "freeze_authority": null,
+      "decimals": 6,
+      "supply_raw": "999682764567027",
+      "is_initialized": true,
+      "supply_ui": 999682764.567027,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 6.33,
+        "top10_pct": 16.68
+      }
+    },
+    "risk_score": 6,
+    "risk_label": "LOW",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 2.0,
+        "liquidity": 0.0,
+        "mint_authority": 0.0,
+        "freeze_authority": 0.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 3.6
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:33:35Z"
+  },
+  {
+    "coin_id": "chill-guy",
+    "symbol": "chillguy",
+    "name": "Just a chill guy",
+    "mint": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
+    "source": "solana-ecosystem",
+    "price_usd": 0.00759966,
+    "price_change_24h_pct": 4.05618,
+    "market_cap_usd": 7599167,
+    "volume_24h_usd": 4495351,
+    "liquidity_usd": 853221.78,
+    "pair_count": 24,
+    "pair_age_days": 756.2,
+    "dex_url": "https://dexscreener.com/solana/93tjgwff5ac5thymi8c4wejvvqq4tumemuyw1leyz7bu",
+    "onchain": {
+      "mint_authority": null,
+      "freeze_authority": null,
+      "decimals": 6,
+      "supply_raw": "999934747696937",
+      "is_initialized": true,
+      "supply_ui": 999934747.696937,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 14.39,
+        "top10_pct": 50.78
+      }
+    },
+    "risk_score": 12,
+    "risk_label": "LOW",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 10.9,
+        "liquidity": 0.0,
+        "mint_authority": 0.0,
+        "freeze_authority": 0.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 1.2
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:26:59Z"
+  },
+  {
+    "coin_id": "spacex-backpack-securities",
+    "symbol": "spcx",
+    "name": "SpaceX (Backpack Securities)",
+    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+    "source": "solana-ecosystem",
+    "price_usd": 143.73,
+    "price_change_24h_pct": 5.36799,
+    "market_cap_usd": 14995101,
+    "volume_24h_usd": 5729417,
+    "liquidity_usd": 5341795.54,
+    "pair_count": 30,
+    "pair_age_days": 182.4,
+    "dex_url": "https://dexscreener.com/solana/fjuby7jjf9dxj9d3r7chpvcnofw2iqxf7f7p3vqx4jza",
+    "onchain": {
+      "mint_authority": "HK6jF79duLLLfCMRQFBSgo6CgQ5mF4tFMFU7CmKcXctZ",
+      "freeze_authority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+      "decimals": 6,
+      "supply_raw": "104336786057",
+      "is_initialized": true,
+      "supply_ui": 104336.786057,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 6.98,
+        "top10_pct": 36.91
+      }
+    },
+    "risk_score": 27,
+    "risk_label": "MODERATE",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 6.7,
+        "liquidity": 0.0,
+        "mint_authority": 10.0,
+        "freeze_authority": 10.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 0.0
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:26:04Z"
+  },
+  {
+    "coin_id": "hylo-usd",
+    "symbol": "hyusd",
+    "name": "Hylo USD",
+    "mint": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
+    "source": "trending",
+    "price_usd": 0.837535,
+    "price_change_24h_pct": -13.2913,
+    "market_cap_usd": 12957297,
+    "volume_24h_usd": 1188386,
+    "liquidity_usd": 1136209.4,
+    "pair_count": 16,
+    "pair_age_days": 468.7,
+    "dex_url": "https://dexscreener.com/solana/4tjw2axbtxtt6nkbjb5pzweptw84cb7e1b6tdcclgfrc",
+    "onchain": {
+      "mint_authority": "CfuSViqf6wvUKEprLhtuCsSanvfAsMbDmkAW92FP95qe",
+      "freeze_authority": null,
+      "decimals": 6,
+      "supply_raw": "6413645050022",
+      "is_initialized": true,
+      "supply_ui": 6413645.050022,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 44.93,
+        "top10_pct": 91.08
+      }
+    },
+    "risk_score": 42,
+    "risk_label": "MODERATE",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 26.1,
+        "liquidity": 0.0,
+        "mint_authority": 10.0,
+        "freeze_authority": 0.0,
+        "volume_ratio": 5.7,
+        "token_age": 0.0,
+        "market_cap_size": 0.0
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:24:30Z"
+  },
+  {
+    "coin_id": "quantus",
+    "symbol": "qtc",
+    "name": "Quantus",
+    "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+    "source": "trending",
+    "price_usd": 33.7,
+    "price_change_24h_pct": 2.37617,
+    "market_cap_usd": 13281676,
+    "volume_24h_usd": 843865,
+    "liquidity_usd": 1131238.69,
+    "pair_count": 15,
+    "pair_age_days": 29.4,
+    "dex_url": "https://dexscreener.com/solana/eqp1nzgmjpkbvoyeckrfpaudhfzm65tvxtxdbc2bjgn5",
+    "onchain": {
+      "mint_authority": "FvULawNPGBbuwYus74ECaQoV1oH9Tk6XPN7VPN51NYds",
+      "freeze_authority": null,
+      "decimals": 9,
+      "supply_raw": "49623444019612",
+      "is_initialized": true,
+      "supply_ui": 49623.444019612,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 56.63,
+        "top10_pct": 71.08
+      }
+    },
+    "risk_score": 44,
+    "risk_label": "MODERATE",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 18.0,
+        "liquidity": 0.0,
+        "mint_authority": 10.0,
+        "freeze_authority": 0.0,
+        "volume_ratio": 7.2,
+        "token_age": 8.7,
+        "market_cap_size": 0.0
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:25:12Z"
+  },
+  {
+    "coin_id": "perle",
+    "symbol": "prl",
+    "name": "Perle",
+    "mint": "PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs",
+    "source": "solana-ecosystem",
+    "price_usd": 0.059408,
+    "price_change_24h_pct": 10.61817,
+    "market_cap_usd": 10396347,
+    "volume_24h_usd": 5321742,
+    "liquidity_usd": 9892.19,
+    "pair_count": 2,
+    "pair_age_days": 261.6,
+    "dex_url": "https://dexscreener.com/solana/dyxp5fh3eh7idevhv9bflgnpwvxwfe5ywpgayjuzzbgd",
+    "onchain": {
+      "mint_authority": null,
+      "freeze_authority": null,
+      "decimals": 8,
+      "supply_raw": "99999998519789009",
+      "is_initialized": true,
+      "supply_ui": 999999985.19789,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 30.8,
+        "top10_pct": 95.56
+      }
+    },
+    "risk_score": 49,
+    "risk_label": "MODERATE",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 28.0,
+        "liquidity": 21.3,
+        "mint_authority": 0.0,
+        "freeze_authority": 0.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 0.0
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:30:13Z"
+  },
+  {
+    "coin_id": "portal-2",
+    "symbol": "portal",
+    "name": "Portal",
+    "mint": "FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5",
+    "source": "solana-ecosystem",
+    "price_usd": 0.01859761,
+    "price_change_24h_pct": 1.36112,
+    "market_cap_usd": 16599517,
+    "volume_24h_usd": 31142232,
+    "liquidity_usd": 0.0,
+    "pair_count": 1,
+    "pair_age_days": 193.8,
+    "dex_url": null,
+    "onchain": {
+      "mint_authority": "9TYsCtMbU65EdD883WxQ4eNqYZ3VxVKsiLRuMb6PddJa",
+      "freeze_authority": null,
+      "decimals": 9,
+      "supply_raw": "879426189824205",
+      "is_initialized": true,
+      "supply_ui": 879426.189824205,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 14.26,
+        "top10_pct": 64.04
+      }
+    },
+    "risk_score": 50,
+    "risk_label": "HIGH",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 15.4,
+        "liquidity": 25.0,
+        "mint_authority": 10.0,
+        "freeze_authority": 0.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 0.0
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:32:53Z"
+  },
+  {
+    "coin_id": "connect-token-wct",
+    "symbol": "wct",
+    "name": "WalletConnect Token",
+    "mint": "WCTk5xWdn5SYg56twGj32sUF3W4WFQ48ogezLBuYTBY",
+    "source": "solana-ecosystem",
+    "price_usd": 0.02463275,
+    "price_change_24h_pct": 1.93274,
+    "market_cap_usd": 12456952,
+    "volume_24h_usd": 4415003,
+    "liquidity_usd": 27380.73,
+    "pair_count": 2,
+    "pair_age_days": 558.1,
+    "dex_url": "https://dexscreener.com/solana/bcukbw9zcaaxrygexdetje7zc17zekhgvnifauagn8ny",
+    "onchain": {
+      "mint_authority": "Ssq3uBqU9zNAJYyxpajjPg2D9eoCdL1uKecSMpbjqNK",
+      "freeze_authority": null,
+      "decimals": 9,
+      "supply_raw": "13907632337840055",
+      "is_initialized": true,
+      "supply_ui": 13907632.337840056,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 35.14,
+        "top10_pct": 89.78
+      }
+    },
+    "risk_score": 51,
+    "risk_label": "HIGH",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 25.5,
+        "liquidity": 15.8,
+        "mint_authority": 10.0,
+        "freeze_authority": 0.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 0.0
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:27:40Z"
+  },
+  {
+    "coin_id": "solayer",
+    "symbol": "layer",
+    "name": "Solayer",
+    "mint": "LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc",
+    "source": "solana-ecosystem",
+    "price_usd": 0.03513039,
+    "price_change_24h_pct": 4.12003,
+    "market_cap_usd": 7377383,
+    "volume_24h_usd": 8153573,
+    "liquidity_usd": 14213.51,
+    "pair_count": 5,
+    "pair_age_days": 668.5,
+    "dex_url": "https://dexscreener.com/solana/d3xcj7ztldpejqteszk3wcvwgssz4nnvtbepflxbskar",
+    "onchain": {
+      "mint_authority": "7671j7qpSf9X5KbQDraXReGK8Dxg5xGjr9n913BWhqru",
+      "freeze_authority": "7671j7qpSf9X5KbQDraXReGK8Dxg5xGjr9n913BWhqru",
+      "decimals": 9,
+      "supply_raw": "999998052705242301",
+      "is_initialized": true,
+      "supply_ui": 999998052.7052423,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 21.94,
+        "top10_pct": 84.75
+      }
+    },
+    "risk_score": 64,
+    "risk_label": "HIGH",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 23.4,
+        "liquidity": 19.3,
+        "mint_authority": 10.0,
+        "freeze_authority": 10.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 1.3
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:29:19Z"
+  },
+  {
+    "coin_id": "coin98",
+    "symbol": "c98",
+    "name": "Coin98",
+    "mint": "C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9",
+    "source": "solana-ecosystem",
+    "price_usd": 0.00723454,
+    "price_change_24h_pct": 4.16512,
+    "market_cap_usd": 7234527,
+    "volume_24h_usd": 8619049,
+    "liquidity_usd": 282.02,
+    "pair_count": 2,
+    "pair_age_days": 605.0,
+    "dex_url": "https://dexscreener.com/solana/5adcyosuhowg7vbzcvkvul5cbzqy1hc1jrswaif5psdh",
+    "onchain": {
+      "mint_authority": "GMHPeJLJcVe52iYnw5CAbGzsXYR2Jfe9cyD5x8k7fPGc",
+      "freeze_authority": null,
+      "decimals": 6,
+      "supply_raw": "1548724912279",
+      "is_initialized": true,
+      "supply_ui": 1548724.912279,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 74.4,
+        "top10_pct": 100.0
+      }
+    },
+    "risk_score": 66,
+    "risk_label": "HIGH",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 30,
+        "liquidity": 25.0,
+        "mint_authority": 10.0,
+        "freeze_authority": 0.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 1.4
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:31:56Z"
+  },
+  {
+    "coin_id": "woo-network",
+    "symbol": "woo",
+    "name": "WOO",
+    "mint": "Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX",
+    "source": "solana-ecosystem",
+    "price_usd": 0.01244384,
+    "price_change_24h_pct": -6.69487,
+    "market_cap_usd": 23095491,
+    "volume_24h_usd": 42304732,
+    "liquidity_usd": 15735.76,
+    "pair_count": 1,
+    "pair_age_days": 221.4,
+    "dex_url": "https://dexscreener.com/solana/bu18p4wb1vekozcssb18rd2ga1jfcbyqcphjgnuildnt",
+    "onchain": {
+      "mint_authority": "7GjWQNVEKAekGX5fwJcJaGbBXr49sFdfZ6DMZbg88PUW",
+      "freeze_authority": "7GjWQNVEKAekGX5fwJcJaGbBXr49sFdfZ6DMZbg88PUW",
+      "decimals": 9,
+      "supply_raw": "2559397418241963",
+      "is_initialized": true,
+      "supply_ui": 2559397.418241963,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 41.21,
+        "top10_pct": 96.97
+      }
+    },
+    "risk_score": 67,
+    "risk_label": "HIGH",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 28.6,
+        "liquidity": 18.8,
+        "mint_authority": 10.0,
+        "freeze_authority": 10.0,
+        "volume_ratio": 0.0,
+        "token_age": 0.0,
+        "market_cap_size": 0.0
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:28:23Z"
+  },
+  {
+    "coin_id": "alphabet-class-a-ondo-tokenized-stock",
+    "symbol": "googlon",
+    "name": "Alphabet Class A (Ondo Tokenized Stock)",
+    "mint": "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
+    "source": "solana-ecosystem",
+    "price_usd": 269.89,
+    "price_change_24h_pct": -0.0931,
+    "market_cap_usd": 21545561,
+    "volume_24h_usd": 6954357,
+    "liquidity_usd": 2184.76,
+    "pair_count": 1,
+    "pair_age_days": 57.2,
+    "dex_url": "https://dexscreener.com/solana/2yaewxh8qce5g7z6f139lcurxzdefbwi56nfjjskxzws",
+    "onchain": {
+      "mint_authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+      "freeze_authority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+      "decimals": 9,
+      "supply_raw": "2444444557731",
+      "is_initialized": true,
+      "supply_ui": 2451.784293443,
+      "concentration_source": "rugcheck:topHolders",
+      "concentration": {
+        "accounts_seen": 20,
+        "top1_pct": 43.35,
+        "top10_pct": 91.51
+      }
+    },
+    "risk_score": 78,
+    "risk_label": "EXTREME",
+    "score_breakdown": {
+      "components": {
+        "holder_concentration": 26.3,
+        "liquidity": 25.0,
+        "mint_authority": 10.0,
+        "freeze_authority": 10.0,
+        "volume_ratio": 0.0,
+        "token_age": 7.1,
+        "market_cap_size": 0.0
+      },
+      "defaulted_components": []
+    },
+    "checked_at": "2026-12-12T00:31:06Z"
+  }
+]
