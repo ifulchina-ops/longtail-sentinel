@@ -8,6 +8,8 @@ what it would have done.
 Built for the **Superteam × CoinGecko Long Tail Hackathon** (AI Agents track)
 by **Eleenskie**.
 
+**Live demo:** https://ifulchina-ops.github.io/longtail-sentinel/
+
 ![Dashboard](docs/screenshots/dashboard-desktop.png)
 
 ## Why
